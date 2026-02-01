@@ -1,16 +1,46 @@
-# the_wearables
+# 👟 The Wearables
 
-A new Flutter project.
+A Flutter-based **e-commerce mobile application for shoes**, focused on clean UI, smooth interactions, and a modern shopping experience.
 
-## Getting Started
+> 🚧 **Status:** Under active development  
+> Currently, only the **Intro / Onboarding page** is implemented. The rest of the app is still being built.
+
+---
+
+## 📱 About the Project
+
+**The Wearables** is an e-commerce Flutter app designed specifically for selling shoes online.
+
+The goal is to create a fast, intuitive, and visually appealing shopping experience.
+
+### Current Progress
+
+- ✅ Intro / Landing Page  
+- ⏳ Home Page (in progress)  
+- ⏳ Product Listing (planned)  
+- ⏳ Product Details (planned)  
+- ⏳ Cart & Checkout (planned)
+
+This repository will be updated regularly as features are added.
+
+---
+
+## 🚀 Getting Started
 
 This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+### Prerequisites
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Make sure you have:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter SDK installed
+- Android Studio / VS Code
+- Emulator or physical device
+
+### Run Locally
+
+Clone the repository and run:
+
+```bash
+flutter pub get
+flutter run
